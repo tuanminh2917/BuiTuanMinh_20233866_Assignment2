@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\HUST\\GameProgramming\\proj01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|f:\\hust\\gameprogramming\\proj01\\assets\\scripts\\characteranimationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\characteranimationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|F:\\HUST\\GameProgramming\\proj01\\assets\\scripts\\charactermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\charactermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|F:\\HUST\\GameProgramming\\proj01\\assets\\scripts\\playermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|f:\\hust\\gameprogramming\\proj01\\assets\\scripts\\playeranimationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playeranimationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|F:\\HUST\\GameProgramming\\proj01\\assets\\scripts\\inputplayermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\inputplayermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|F:\\HUST\\GameProgramming\\proj01\\assets\\scripts\\playerlocomotionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{074EF972-AB80-3C2D-6116-5F28A0AA1742}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerlocomotionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CharacterAnimationManager.cs",
+              "DocumentMoniker": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\CharacterAnimationManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CharacterAnimationManager.cs",
+              "ToolTip": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\CharacterAnimationManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CharacterAnimationManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T04:03:49.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerAnimationManager.cs",
+              "DocumentMoniker": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\PlayerAnimationManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerAnimationManager.cs",
+              "ToolTip": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\PlayerAnimationManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerAnimationManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T04:02:43.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerLocomotionManager.cs",
+              "DocumentMoniker": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\PlayerLocomotionManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerLocomotionManager.cs",
+              "ToolTip": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\PlayerLocomotionManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerLocomotionManager.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwB0AAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:58:03.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CharacterManager.cs",
+              "DocumentMoniker": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\CharacterManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CharacterManager.cs",
+              "ToolTip": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\CharacterManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CharacterManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:57:02.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerManager.cs",
+              "DocumentMoniker": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\PlayerManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerManager.cs",
+              "ToolTip": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\PlayerManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerManager.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwB0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:55:42.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InputPlayerManager.cs",
+              "DocumentMoniker": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\InputPlayerManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\InputPlayerManager.cs",
+              "ToolTip": "F:\\HUST\\GameProgramming\\proj01\\Assets\\Scripts\\InputPlayerManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\InputPlayerManager.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowD8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:54:33.748Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
